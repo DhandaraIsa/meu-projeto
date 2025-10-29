@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Organização Exemplo — Início</title>
+  <meta name="description" content="Organização Exemplo — ações sociais e contato.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner" role="banner">
+    <div class="brand">
+      <img src="WhatsApp Image 2025-10-29 at 15.51.05.jpeg" alt="Logotipo da Organização Exemplo">
+      <div>
+        <strong>Organização Exemplo</strong><br>
+        <span class="small">Trabalho social e apoio comunitário</span>
+      </div>
+    </div>
+    <nav role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos Sociais</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container" id="main" role="main">
+  <section class="hero">
+    <article class="card">
+      <h1>Bem-vindo à Organização Exemplo</h1>
+      <p class="small">Nossa missão: apoiar famílias e promover voluntariado local.</p>
+      <p>Atuamos com programas de educação, saúde preventiva e apoio emergencial. Saiba como participar como voluntário ou fazer uma doação.</p>
+
+      <h2>Contato</h2>
+      <address>
+        <p class="small">Rua Exemplo, 123 — Centro, Cidade — Estado</p>
+        <p class="small">Telefone: <a href="tel:+5511999999999">+55 (11) 99999-9999</a></p>
+        <p class="small">Email: <a href="mailto:contato@organizacaoexemplo.org">contato@organizacaoexemplo.org</a></p>
+      </address>
+    </article>
+
+    <figure>
+      <img src="5e09e81f-3859-4ec2-aee2-ffafcaa1b32d.jpeg" alt="Equipe voluntária trabalhando em projeto comunitário">
+      <figcaption class="small">Voluntários em ação — imagem ilustrativa.</figcaption>
+    </figure>
+  </section>
+
+  <section style="margin-top:1rem" class="card" aria-labelledby="receba-news">
+    <h2 id="receba-news">Receba notícias</h2>
+    <form action="#" method="get" onsubmit="alert('Obrigado! (exemplo)'); return false;" class="small">
+      <label for="newsletter-email">Seu e-mail</label>
+      <input id="newsletter-email" name="email" type="email" required placeholder="seu@exemplo.com">
+      <button type="submit" style="margin-top:.5rem; padding:.6rem .9rem; border-radius:8px; border:0; background:var(--primary); color:#fff">Inscrever</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div class="small">© <span id="year"></span> Organização Exemplo</div>
+    <div class="small">Criado para avaliação de HTML5 — contendo semântica, formulários e multimídia</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
